@@ -1,7 +1,7 @@
 # Declarative environment for the Hello Labspace lab, run from source.
 #
 #   sbx env run examples/hello-lab        # build + compose + boot, then open it
-#   sbx env rm -f hello-lab               # tear it down
+#   sbx env rm examples/hello-lab -f      # tear it down (path to the env file, not the name)
 #
 # Replaces the long `sbx run shell --kit ./kit --kit ./examples/hello-lab -p ...`
 # command: the agent, kits and ports all live here. `sbx env` is experimental,

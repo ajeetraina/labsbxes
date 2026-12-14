@@ -1,7 +1,7 @@
 # Declarative environment for the Building Container Images lab, run from source.
 #
 #   sbx env run examples/building-images-lab    # build + compose + boot, then open it
-#   sbx env rm -f building-images-lab           # tear it down
+#   sbx env rm examples/building-images-lab -f  # tear it down (path to the env file, not the name)
 #
 # Replaces the long `sbx run shell --kit ./kit --kit ./examples/building-images-lab
 # -p ...` command. `sbx env` is experimental, so this file's format may change.
